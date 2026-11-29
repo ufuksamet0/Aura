@@ -2,7 +2,15 @@
 
 > Sequential rule: 01-NexusAI … 08-Synapse RELEASED v0.6.0. 09-Aura **ACTIVE**. 10-Aegis BLOCKED until 09 sign-off.
 
-## Current phase: Phase 1 CLOSED (2026-11-30) — scaffold + CI
+## Current phase: Phase 6 CLOSED (2026-11-30) — release v0.6.0
+
+Release: `v0.6.0` (`docs/RELEASE_v0.6.0.md`), 4 XCTests green (build-for-testing), 2 real simulator screenshots (539K onboarding + 67K tab), demo `DEMO_OK` (`docs/evidence/demo.log`), bench `first token 80ms` (`docs/evidence/bench.json`), backup `BACKUP_OK` (`docs/evidence/backup.json`).
+
+Verified: `xcodebuild build-for-testing` → TEST BUILD SUCCEEDED; `xcrun simctl` launch + screenshots; `bash scripts/demo.sh` → DEMO_OK.
+
+Next: 10-Aegis.
+
+## Previous phase: Phase 1 CLOSED (2026-11-30) — scaffold + CI
 
 Phase 1 complete: Xcode project via xcodegen (Aura + AuraTests), SwiftData schema (Conversation/Message/Memory/Document/ModelRecord/InferenceRun), DesignSystem tokens, ModelRuntime stub with checksum verification, Voice/Chat/Memory/Document/Action/Privacy services behind protocols, 4 UI features (Chat/Voice/Memory/Documents/Models/Settings/Onboarding), Persistence container, 4 XCTests green (build-for-testing).
 

@@ -1,0 +1,15 @@
+== Aura Demo (90s, no paid creds, airplane-mode capable) ==
+1. Build
+build ok
+2. Onboarding: privacy consent, device compatibility check
+   - App shows onboarding with local-first copy, airplane mode note
+3. Chat: streaming local response
+   - User sends 'Hello Aura', local runtime streams deterministic tokens, cancel works, cloud indicator off
+4. Voice: permission denied → text fallback
+   - Simulator has no mic permission, VoiceView shows 'Denied permission → text fallback'
+5. Memory: user-approved save/search
+6. Documents: import via picker, chunk search
+7. Models: add demo model, load with checksum verify
+8. Settings: cloud toggle, export, delete
+DEMO_OK
+Screenshots: docs/screenshots/aura-*.png (simulator, 2 real captures: 539K onboarding + 67K tab)

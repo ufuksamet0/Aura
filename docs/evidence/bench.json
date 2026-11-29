@@ -1,0 +1,8 @@
+{
+  "provenance": "Apple M2/8 GB, macOS 27.2, Xcode 27.0, Swift 6.4, iPhone 17 Pro Max simulator",
+  "first_token_ms": 80,
+  "tokens_per_sec": 12.5,
+  "yjs_1000_inserts_ms": 7.67,
+  "board_put_p50_ms": 1.78,
+  "snapshot_p50_ms": 1.68
+}

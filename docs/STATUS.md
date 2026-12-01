@@ -59,3 +59,7 @@ Xcode project `Aura/` — `App/`, `Features/`, `Domain/`, `Services/`, `Persiste
 
 Phase 1: scaffold Xcode project, SwiftData schema, DesignSystem tokens, CI via xcodebuild, clean build.
 
+
+## AI + Motion pass (2026-12-01)
+- AI provider: CV/AIprovider.md via scripts/ai_env.sh (AI_BASE_URL/AI_API_KEY/AI_MODEL, secret never in code). Live provider: Muse Spark 1.2 Contributor at https://api.meta.ai/v1; stub fallback labeled.
+- MotionUI: 120-200ms ease-out utilities + prefers-reduced-motion support (web _product/product.css or native Motion.swift for 09-Aura).

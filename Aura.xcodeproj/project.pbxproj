@@ -8,16 +8,37 @@
 
 /* Begin PBXBuildFile section */
 		001CC5BF753FB537B54DB598 /* ModelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D17402B92BCC70C8D18D98D /* ModelsView.swift */; };
+		00C93932EA704DB1FFC331AC /* MemoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCD9385A4910D3968A7D61CA /* MemoryStore.swift */; };
+		01364E208578C1077B93FC1F /* DocumentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25D87B6DF92825A75BBD093 /* DocumentsView.swift */; };
 		0754FE6E3D5A5B9F15CDC2DA /* DocumentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25D87B6DF92825A75BBD093 /* DocumentsView.swift */; };
+		0AFF7055051D344CBC1CA3D1 /* VoiceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA5363F3E0EEF79EC2C83307 /* VoiceService.swift */; };
+		0EEA29CCEF4B672D43BCEE81 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4FD8205EC1CE4B4C85EA7B /* OnboardingView.swift */; };
+		13975B11B2358A6608EA51B5 /* VoiceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F784F50B1E11DB0B09C01F1 /* VoiceView.swift */; };
 		242CFCF3509643C9D9269824 /* ChatService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA770B117FD4B3A3865E480 /* ChatService.swift */; };
 		292C54300F1CD4BF2A5E45CA /* AuraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DADD8821F9A122DCD2B2410C /* AuraApp.swift */; };
+		29667EE3D8B7EE5173BB2728 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40F68E3BCE63C5D435825124 /* ChatView.swift */; };
 		2C566B098E8C0ADC831E3153 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EB45D78B6E32B6E6C3A42418 /* Assets.xcassets */; };
 		3219A5BFECE6867AF7282F4E /* Tokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2C42486A12630CCC0D404AF /* Tokens.swift */; };
+		373CC298BB4C426576EBA4A2 /* PrivacyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 416848819D0C2DD3ED4DE891 /* PrivacyService.swift */; };
 		3C3F0F59C7713839D4E6A07A /* PrivacyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 416848819D0C2DD3ED4DE891 /* PrivacyService.swift */; };
+		518AE1586842C9A0CB48CFB7 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0196B27A34119F6F15B60577 /* Persistence.swift */; };
 		53FD0DE01FA8DEDA8691B387 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C3BB495DD9C6A2D3939A1A4 /* ContentView.swift */; };
+		661EFC653AEC6E7169AD8EC2 /* ProviderConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4717305C8281AD9CB365F9C7 /* ProviderConfiguration.swift */; };
+		6A5214BCFCAC8057B8E8F2F5 /* Motion.swift in Sources */ = {isa = PBXBuildFile; fileRef = D956CB96751B3EA0A8414003 /* Motion.swift */; };
+		76C432C10C85204CB50DF1F6 /* ModelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D17402B92BCC70C8D18D98D /* ModelsView.swift */; };
+		7A7B120B2159957E375B2893 /* AuraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DADD8821F9A122DCD2B2410C /* AuraApp.swift */; };
+		7B73ACD297418A88DE2275EF /* ActionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97AD8D96B5FFCCA7B857D7AB /* ActionService.swift */; };
+		7C8E51A18BDD76BCB3FDC687 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C3BB495DD9C6A2D3939A1A4 /* ContentView.swift */; };
 		8F7AA5F07587206998DDE83F /* MemoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C632569BB3942544B865419 /* MemoryView.swift */; };
+		916D2E6773C2CD2546D96757 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EB45D78B6E32B6E6C3A42418 /* Assets.xcassets */; };
+		917D74457EABC5E42E3140A4 /* MemoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C632569BB3942544B865419 /* MemoryView.swift */; };
 		9B9D229431421BD4D0BB0030 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7AEB97D91F5B2F6A1C9D5F6 /* Models.swift */; };
+		A3744360825449A6BEAB9C04 /* ModelRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2F0A799BF05FE3D63962C6 /* ModelRuntime.swift */; };
+		B0A6C6C729F0897312AB9109 /* ChatService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA770B117FD4B3A3865E480 /* ChatService.swift */; };
 		B29B75E9A507F90D781DCC37 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4FD8205EC1CE4B4C85EA7B /* OnboardingView.swift */; };
+		BE2FD1BB03E2083A7231F451 /* AuraTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8437A53BABD0DFDA329B341F /* AuraTests.swift */; };
+		C16BEFB812E621A51DB9D69A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7AEB97D91F5B2F6A1C9D5F6 /* Models.swift */; };
+		C7D748353CBFEC4AE795BA2D /* DocumentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9075F1B58209ACA3D370557 /* DocumentService.swift */; };
 		CF133D663B1B2190E477BADE /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0196B27A34119F6F15B60577 /* Persistence.swift */; };
 		D25C50E4465CB90B605813BC /* ActionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97AD8D96B5FFCCA7B857D7AB /* ActionService.swift */; };
 		D27DBE3D257A6535DBC76E75 /* VoiceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA5363F3E0EEF79EC2C83307 /* VoiceService.swift */; };
@@ -25,7 +46,11 @@
 		D5F8EEA379D1F4F1DC370995 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40F68E3BCE63C5D435825124 /* ChatView.swift */; };
 		D7580AB018B9D36804EFD800 /* ModelRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2F0A799BF05FE3D63962C6 /* ModelRuntime.swift */; };
 		E0412C350F2BEA2CD11DC22E /* MemoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCD9385A4910D3968A7D61CA /* MemoryStore.swift */; };
+		E6DBA0FB98BC8861A6E26275 /* Motion.swift in Sources */ = {isa = PBXBuildFile; fileRef = D956CB96751B3EA0A8414003 /* Motion.swift */; };
+		E9F4049E7ADE45B2132520FF /* ProviderConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4717305C8281AD9CB365F9C7 /* ProviderConfiguration.swift */; };
 		ED15E60E0A18B93EFF1B106B /* VoiceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F784F50B1E11DB0B09C01F1 /* VoiceView.swift */; };
+		F26A9F0BD37D737EB10E23EB /* Tokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2C42486A12630CCC0D404AF /* Tokens.swift */; };
+		F4856CD92346C6DBAD985C55 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 780DFD45C91C797B64F632CB /* SettingsView.swift */; };
 		FA9BC5E13D5227A3943CA59E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 780DFD45C91C797B64F632CB /* SettingsView.swift */; };
 		FDB7096413801458731B1F86 /* DocumentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9075F1B58209ACA3D370557 /* DocumentService.swift */; };
 /* End PBXBuildFile section */
@@ -38,14 +63,23 @@
 			remoteGlobalIDString = 544833A0C6516D03E8600760;
 			remoteInfo = Aura;
 		};
+		B87673AC9B7F69F2E78FCB34 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8BD77261975AF982E9387AD3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08575A1A3D65A2F74BF6C24A;
+			remoteInfo = AuraMac;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		0196B27A34119F6F15B60577 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
 		0F784F50B1E11DB0B09C01F1 /* VoiceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceView.swift; sourceTree = "<group>"; };
 		1D17402B92BCC70C8D18D98D /* ModelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelsView.swift; sourceTree = "<group>"; };
+		335C1165ACE52826AC5418E4 /* AuraMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AuraMac.entitlements; sourceTree = "<group>"; };
 		40F68E3BCE63C5D435825124 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
 		416848819D0C2DD3ED4DE891 /* PrivacyService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyService.swift; sourceTree = "<group>"; };
+		4717305C8281AD9CB365F9C7 /* ProviderConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderConfiguration.swift; sourceTree = "<group>"; };
 		4A9E59AC258B2C2BA91E5EF7 /* Aura.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Aura.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5C632569BB3942544B865419 /* MemoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryView.swift; sourceTree = "<group>"; };
 		6E2F0A799BF05FE3D63962C6 /* ModelRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelRuntime.swift; sourceTree = "<group>"; };
@@ -53,13 +87,16 @@
 		8437A53BABD0DFDA329B341F /* AuraTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraTests.swift; sourceTree = "<group>"; };
 		8C3BB495DD9C6A2D3939A1A4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		97AD8D96B5FFCCA7B857D7AB /* ActionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionService.swift; sourceTree = "<group>"; };
+		99019E44071FDA2B16BB12EB /* AuraMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AuraMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9F4FD8205EC1CE4B4C85EA7B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		A2C42486A12630CCC0D404AF /* Tokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tokens.swift; sourceTree = "<group>"; };
+		A6D350EA41D9A063B1FBE68E /* AuraMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AuraMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A9075F1B58209ACA3D370557 /* DocumentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentService.swift; sourceTree = "<group>"; };
 		AA5363F3E0EEF79EC2C83307 /* VoiceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceService.swift; sourceTree = "<group>"; };
 		B138CD0D2CF77F1BDF8DBFB1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		C25D87B6DF92825A75BBD093 /* DocumentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentsView.swift; sourceTree = "<group>"; };
 		D8CF4CF9E7D0954FEFB3E954 /* AuraTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AuraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D956CB96751B3EA0A8414003 /* Motion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Motion.swift; sourceTree = "<group>"; };
 		DADD8821F9A122DCD2B2410C /* AuraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraApp.swift; sourceTree = "<group>"; };
 		DCD9385A4910D3968A7D61CA /* MemoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryStore.swift; sourceTree = "<group>"; };
 		EB45D78B6E32B6E6C3A42418 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -100,6 +137,7 @@
 				DCD9385A4910D3968A7D61CA /* MemoryStore.swift */,
 				6E2F0A799BF05FE3D63962C6 /* ModelRuntime.swift */,
 				416848819D0C2DD3ED4DE891 /* PrivacyService.swift */,
+				4717305C8281AD9CB365F9C7 /* ProviderConfiguration.swift */,
 				AA5363F3E0EEF79EC2C83307 /* VoiceService.swift */,
 			);
 			name = Services;
@@ -118,6 +156,7 @@
 			isa = PBXGroup;
 			children = (
 				DADD8821F9A122DCD2B2410C /* AuraApp.swift */,
+				335C1165ACE52826AC5418E4 /* AuraMac.entitlements */,
 				8C3BB495DD9C6A2D3939A1A4 /* ContentView.swift */,
 				B138CD0D2CF77F1BDF8DBFB1 /* Info.plist */,
 			);
@@ -128,6 +167,7 @@
 		55843B483334CFF2AF44CFD9 /* DesignSystem */ = {
 			isa = PBXGroup;
 			children = (
+				D956CB96751B3EA0A8414003 /* Motion.swift */,
 				A2C42486A12630CCC0D404AF /* Tokens.swift */,
 			);
 			name = DesignSystem;
@@ -229,6 +269,8 @@
 			isa = PBXGroup;
 			children = (
 				4A9E59AC258B2C2BA91E5EF7 /* Aura.app */,
+				A6D350EA41D9A063B1FBE68E /* AuraMac.app */,
+				99019E44071FDA2B16BB12EB /* AuraMacTests.xctest */,
 				D8CF4CF9E7D0954FEFB3E954 /* AuraTests.xctest */,
 			);
 			name = Products;
@@ -237,6 +279,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		08575A1A3D65A2F74BF6C24A /* AuraMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1217F7B4FC74BB4D799FBCCD /* Build configuration list for PBXNativeTarget "AuraMac" */;
+			buildPhases = (
+				A6C80FD77DBC87FF4E3C5115 /* Sources */,
+				45B617C10B104B07968C080E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AuraMac;
+			packageProductDependencies = (
+			);
+			productName = AuraMac;
+			productReference = A6D350EA41D9A063B1FBE68E /* AuraMac.app */;
+			productType = "com.apple.product-type.application";
+		};
 		544833A0C6516D03E8600760 /* Aura */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2DA791177B86A5E946FD17AD /* Build configuration list for PBXNativeTarget "Aura" */;
@@ -273,6 +333,24 @@
 			productReference = D8CF4CF9E7D0954FEFB3E954 /* AuraTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		F3D5CC9AB76414D478C1F55F /* AuraMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45677D192E50380981A2E779 /* Build configuration list for PBXNativeTarget "AuraMacTests" */;
+			buildPhases = (
+				FD78DD224BB450E27EF12EE3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1996E262C51CB9D97554DE71 /* PBXTargetDependency */,
+			);
+			name = AuraMacTests;
+			packageProductDependencies = (
+			);
+			productName = AuraMacTests;
+			productReference = 99019E44071FDA2B16BB12EB /* AuraMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -282,6 +360,9 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
+					544833A0C6516D03E8600760 = {
+						DevelopmentTeam = WPGW76VV5B;
+					};
 				};
 			};
 			buildConfigurationList = 5BE1483D97C2A0314A01DE80 /* Build configuration list for PBXProject "Aura" */;
@@ -300,11 +381,21 @@
 			targets = (
 				544833A0C6516D03E8600760 /* Aura */,
 				D2A143BC3FFBF9FC613E6D9C /* AuraTests */,
+				08575A1A3D65A2F74BF6C24A /* AuraMac */,
+				F3D5CC9AB76414D478C1F55F /* AuraMacTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		45B617C10B104B07968C080E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				916D2E6773C2CD2546D96757 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EF7572415AB9A34561EA7F0B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -332,13 +423,43 @@
 				D7580AB018B9D36804EFD800 /* ModelRuntime.swift in Sources */,
 				9B9D229431421BD4D0BB0030 /* Models.swift in Sources */,
 				001CC5BF753FB537B54DB598 /* ModelsView.swift in Sources */,
+				E6DBA0FB98BC8861A6E26275 /* Motion.swift in Sources */,
 				B29B75E9A507F90D781DCC37 /* OnboardingView.swift in Sources */,
 				CF133D663B1B2190E477BADE /* Persistence.swift in Sources */,
 				3C3F0F59C7713839D4E6A07A /* PrivacyService.swift in Sources */,
+				661EFC653AEC6E7169AD8EC2 /* ProviderConfiguration.swift in Sources */,
 				FA9BC5E13D5227A3943CA59E /* SettingsView.swift in Sources */,
 				3219A5BFECE6867AF7282F4E /* Tokens.swift in Sources */,
 				D27DBE3D257A6535DBC76E75 /* VoiceService.swift in Sources */,
 				ED15E60E0A18B93EFF1B106B /* VoiceView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6C80FD77DBC87FF4E3C5115 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B73ACD297418A88DE2275EF /* ActionService.swift in Sources */,
+				7A7B120B2159957E375B2893 /* AuraApp.swift in Sources */,
+				B0A6C6C729F0897312AB9109 /* ChatService.swift in Sources */,
+				29667EE3D8B7EE5173BB2728 /* ChatView.swift in Sources */,
+				7C8E51A18BDD76BCB3FDC687 /* ContentView.swift in Sources */,
+				C7D748353CBFEC4AE795BA2D /* DocumentService.swift in Sources */,
+				01364E208578C1077B93FC1F /* DocumentsView.swift in Sources */,
+				00C93932EA704DB1FFC331AC /* MemoryStore.swift in Sources */,
+				917D74457EABC5E42E3140A4 /* MemoryView.swift in Sources */,
+				A3744360825449A6BEAB9C04 /* ModelRuntime.swift in Sources */,
+				C16BEFB812E621A51DB9D69A /* Models.swift in Sources */,
+				76C432C10C85204CB50DF1F6 /* ModelsView.swift in Sources */,
+				6A5214BCFCAC8057B8E8F2F5 /* Motion.swift in Sources */,
+				0EEA29CCEF4B672D43BCEE81 /* OnboardingView.swift in Sources */,
+				518AE1586842C9A0CB48CFB7 /* Persistence.swift in Sources */,
+				373CC298BB4C426576EBA4A2 /* PrivacyService.swift in Sources */,
+				E9F4049E7ADE45B2132520FF /* ProviderConfiguration.swift in Sources */,
+				F4856CD92346C6DBAD985C55 /* SettingsView.swift in Sources */,
+				F26A9F0BD37D737EB10E23EB /* Tokens.swift in Sources */,
+				0AFF7055051D344CBC1CA3D1 /* VoiceService.swift in Sources */,
+				13975B11B2358A6608EA51B5 /* VoiceView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -350,9 +471,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FD78DD224BB450E27EF12EE3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE2FD1BB03E2083A7231F451 /* AuraTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		1996E262C51CB9D97554DE71 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08575A1A3D65A2F74BF6C24A /* AuraMac */;
+			targetProxy = B87673AC9B7F69F2E78FCB34 /* PBXContainerItemProxy */;
+		};
 		96881E0AC55AB979788DF237 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 544833A0C6516D03E8600760 /* Aura */;
@@ -366,6 +500,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = WPGW76VV5B;
 				INFOPLIST_FILE = Aura/App/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -384,6 +519,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = WPGW76VV5B;
 				INFOPLIST_FILE = Aura/App/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -462,12 +598,55 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.9;
 			};
 			name = Release;
+		};
+		A53347EC8F68034B4F5ED415 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Aura/App/AuraMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Aura/App/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Aura uses microphone access for voice input.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Aura transcribes your voice with permission.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.aura.mac;
+				PRODUCT_MODULE_NAME = Aura;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		AC2E734821CF4C42EF6E2133 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Aura/App/AuraMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Aura/App/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Aura uses microphone access for voice input.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Aura transcribes your voice with permission.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.aura.mac;
+				PRODUCT_MODULE_NAME = Aura;
+				SDKROOT = macosx;
+			};
+			name = Debug;
 		};
 		C9706578557311FAF48F009D /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -524,12 +703,28 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.9;
 			};
 			name = Debug;
+		};
+		D02540D418CA1A1FACF0FBFC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AuraMac.app/Contents/MacOS/AuraMac";
+			};
+			name = Release;
 		};
 		DBD11031BF12504E7FD563A9 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -548,6 +743,23 @@
 			};
 			name = Debug;
 		};
+		EBA8B0D4129ED9AF05C3CD3F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AuraMac.app/Contents/MacOS/AuraMac";
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -560,11 +772,29 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
+		1217F7B4FC74BB4D799FBCCD /* Build configuration list for PBXNativeTarget "AuraMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC2E734821CF4C42EF6E2133 /* Debug */,
+				A53347EC8F68034B4F5ED415 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		2DA791177B86A5E946FD17AD /* Build configuration list for PBXNativeTarget "Aura" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1AF98EADB6D93512BF1EE4FA /* Debug */,
 				285729BD2F4393A23943EF8B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		45677D192E50380981A2E779 /* Build configuration list for PBXNativeTarget "AuraMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBA8B0D4129ED9AF05C3CD3F /* Debug */,
+				D02540D418CA1A1FACF0FBFC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

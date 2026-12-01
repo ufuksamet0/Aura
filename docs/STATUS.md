@@ -63,3 +63,9 @@ Phase 1: scaffold Xcode project, SwiftData schema, DesignSystem tokens, CI via x
 ## AI + Motion pass (2026-12-01)
 - AI provider: CV/AIprovider.md via scripts/ai_env.sh (AI_BASE_URL/AI_API_KEY/AI_MODEL, secret never in code). Live provider: Muse Spark 1.2 Contributor at https://api.meta.ai/v1; stub fallback labeled.
 - MotionUI: 120-200ms ease-out utilities + prefers-reduced-motion support (web _product/product.css or native Motion.swift for 09-Aura).
+
+## Full-pass (2026-12-01) — backend/UI, stub-safe
+- CloudRuntime stub test `CloudRuntimeTests` added (missing credentials -> unavailable without network; HTTPS validation unit). `xcodebuild build-for-testing` TEST BUILD SUCCEEDED (iPhone 17 Pro Max). `xcodebuild test` runner hangs in this env (known sim issue, same as prior phases) — tests compile-verified, not executed here.
+- Motion: ChatView uses `Motion.streamingDots(animated: !reduceMotion)` for Thinking state; `Motion.swift` extended with `animated` flag honoring Reduce Motion. Regenerated project via xcodegen (Motion.swift in target).
+- Screenshots refreshed on booted iPhone 17e (`aura-chat/overview-2026-12-01.png`, 58-69K) via simctl install/launch.
+- Bench/demo prior evidence retained (`bench.json` first_token 80ms, `demo.log` DEMO_OK). Live cloud path recorded blocked-pending-key (needs Keychain provider entry + valid key).

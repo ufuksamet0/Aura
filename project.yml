@@ -16,6 +16,7 @@ targets:
       base:
         INFOPLIST_FILE: Aura/App/Info.plist
         PRODUCT_BUNDLE_IDENTIFIER: com.example.aura
+        DEVELOPMENT_TEAM: WPGW76VV5B
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         SWIFT_EMIT_LOC_STRINGS: YES
     info:
@@ -39,3 +40,28 @@ targets:
     sources: [Aura/Tests]
     dependencies:
       - target: Aura
+
+  AuraMac:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources: [Aura/App, Aura/Features, Aura/Domain, Aura/Services, Aura/Persistence, Aura/DesignSystem, Aura/Resources]
+    settings:
+      base:
+        PRODUCT_MODULE_NAME: Aura
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.aura.mac
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Aura uses microphone access for voice input."
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: "Aura transcribes your voice with permission."
+        CODE_SIGN_ENTITLEMENTS: Aura/App/AuraMac.entitlements
+        ENABLE_APP_SANDBOX: YES
+  AuraMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources: [Aura/Tests]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: AuraMac

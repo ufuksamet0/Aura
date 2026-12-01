@@ -7,11 +7,11 @@ enum Motion {
     static let emphasized = Animation.easeOut(duration: 0.2)
 
     @ViewBuilder
-    static func streamingDots() -> some View {
+    static func streamingDots(animated: Bool = true) -> some View {
         HStack(spacing: 4) {
             ForEach(0..<3) { i in
-                Circle().frame(width: 6, height: 6).opacity(0.35)
-                    .animation(.easeInOut(duration: 0.6).repeatForever().delay(Double(i) * 0.15), value: i)
+                Circle().frame(width: 6, height: 6).opacity(animated ? 0.35 : 0.6)
+                    .animation(animated ? .easeInOut(duration: 0.6).repeatForever().delay(Double(i) * 0.15) : .none, value: i)
             }
         }
         .accessibilityHidden(true)

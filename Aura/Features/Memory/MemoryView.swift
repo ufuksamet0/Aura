@@ -4,8 +4,8 @@ import SwiftData
 struct MemoryView: View {
     @Environment(\.modelContext) var ctx
     @Query(sort: \MemoryItem.createdAt, order: .reverse) var items: [MemoryItem]
-    @State var query = ""
-    @State var newText = ""
+    @State private var query = ""
+    @State private var newText = ""
     var filtered: [MemoryItem] { query.isEmpty ? items : items.filter{ $0.text.localizedCaseInsensitiveContains(query)} }
     var body: some View {
         NavigationStack {

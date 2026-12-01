@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct OnboardingView: View {
-    @AppStorage("hasOnboarded") var hasOnboarded = false
+    @AppStorage("hasOnboarded") private var hasOnboarded = false
     var body: some View {
         VStack(spacing:20) {
             Text("Welcome to Aura").font(.largeTitle).bold()

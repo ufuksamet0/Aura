@@ -1,6 +1,7 @@
 import Foundation
 import SwiftData
 
+@MainActor
 protocol ChatService {
     func send(prompt: String, conversation: Conversation, context: ChatContext) -> AsyncThrowingStream<String, Error>
 }
@@ -16,7 +17,7 @@ final class ChatServiceImpl: ChatService {
     init(runtime: ModelRuntime) { self.runtime = runtime }
     func send(prompt: String, conversation: Conversation, context: ChatContext) -> AsyncThrowingStream<String, Error> {
         guard let model = context.model else {
-            return AsyncThrowingStream { $0.yield("No model loaded."); $0.finish() }
+            return AsyncThrowingStream { $0.finish(throwing: RuntimeError.notLoaded) }
         }
         return runtime.generate(prompt: prompt, model: model)
     }

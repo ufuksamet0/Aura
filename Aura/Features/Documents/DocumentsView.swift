@@ -3,25 +3,33 @@ import SwiftData
 import UniformTypeIdentifiers
 
 struct DocumentsView: View {
-    @Environment(\.modelContext) var ctx
-    @Query(sort: \DocumentRecord.createdAt, order: .reverse) var docs: [DocumentRecord]
-    @State var query = ""
+    @Environment(\.modelContext) private var context
+    @Query(sort: \DocumentRecord.createdAt, order: .reverse) private var documents: [DocumentRecord]
+    @State private var query = ""
+    @State private var importing = false
+    @State private var message = ""
+    private var filtered: [DocumentRecord] { documents.filter { query.isEmpty || $0.name.localizedCaseInsensitiveContains(query) || $0.content.localizedCaseInsensitiveContains(query) } }
     var body: some View {
         NavigationStack {
             List {
-                Section { TextField("Search docs", text: $query) }
-                Section {
-                    ForEach(docs.filter{ query.isEmpty || $0.name.localizedCaseInsensitiveContains(query)}) { d in
-                        VStack(alignment:.leading){ Text(d.name); Text("\(d.size) bytes • \(d.checksum.prefix(12))").font(.caption).foregroundStyle(.secondary) }
-                    }.onDelete{ idx in for i in idx { ctx.delete(docs[i]) } }
-                }
-            }.navigationTitle("Documents")
-            .toolbar {
-                Button("Import") {
-                    // stub: create synthetic doc
-                    let rec = DocumentRecord(name: "demo_\(Int.random(in:0...100)).txt", size: 1024, checksum: "sha256:demo")
-                    ctx.insert(rec)
-                }
+                if !message.isEmpty { Text(message).foregroundStyle(.red) }
+                ForEach(filtered) { document in
+                    NavigationLink {
+                        ScrollView { Text(document.content).textSelection(.enabled).padding() }.navigationTitle(document.name)
+                    } label: {
+                        VStack(alignment: .leading) { Text(document.name); Text("\(document.size) bytes · \(document.checksum.prefix(20))").font(.caption).foregroundStyle(.secondary) }
+                    }
+                }.onDelete { offsets in for index in offsets { context.delete(filtered[index]) }; try? context.save() }
+            }
+            .overlay { if documents.isEmpty { ContentUnavailableView("No documents", systemImage: "doc", description: Text("Import a text or PDF file. Its content stays on your device.")) } }
+            .searchable(text: $query, prompt: "Search document contents")
+            .navigationTitle("Documents")
+            .toolbar { Button("Import", systemImage: "square.and.arrow.down") { importing = true } }
+            .fileImporter(isPresented: $importing, allowedContentTypes: [.plainText, .pdf]) { result in
+                do {
+                    let document = try DocumentServiceImpl().importFile(url: result.get())
+                    context.insert(document); try context.save(); message = ""
+                } catch { message = error.localizedDescription }
             }
         }
     }

@@ -1,0 +1,15 @@
+name: Native verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - run: brew install xcodegen
+      - run: xcodegen generate
+      - name: Mac unit tests
+        run: xcodebuild -project Aura.xcodeproj -scheme AuraMac -destination 'platform=macOS' -derivedDataPath .build/ci CODE_SIGNING_ALLOWED=NO test
+      - name: iPhone simulator build
+        run: xcodebuild -project Aura.xcodeproj -scheme Aura -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath .build/ci-ios CODE_SIGNING_ALLOWED=NO build

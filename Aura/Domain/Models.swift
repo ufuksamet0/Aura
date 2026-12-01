@@ -6,7 +6,7 @@ final class Conversation {
     @Attribute(.unique) var id: UUID
     var title: String
     var createdAt: Date
-    @Relationship(deleteRule: .cascade) var messages: [Message] = []
+    @Relationship(deleteRule: .cascade, inverse: \Message.conversation) var messages: [Message] = []
     var isLocal: Bool = true
     init(title: String = "New Chat") { self.id = UUID(); self.title = title; self.createdAt = Date(); }
 }
@@ -37,6 +37,7 @@ final class MemoryItem {
 final class DocumentRecord {
     @Attribute(.unique) var id: UUID
     var name: String
+    var content: String = ""
     var size: Int
     var checksum: String
     var createdAt: Date

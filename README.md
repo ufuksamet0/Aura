@@ -2,7 +2,9 @@
 
 Local-first SwiftUI app with SwiftData, Keychain, deterministic stub runtime (no model download required). Privacy: default local, cloud opt-in per message.
 
-> Screenshot note: this package ships no verified UI capture. Earlier simulator captures turned out to be blank and were removed; a device/simulator capture pass is still pending.
+![Onboarding on iPhone 17 Pro Max simulator](docs/screenshots/onboarding-iphone17promax.png)
+
+> Screenshot note: the capture above is a real simulator frame (`xcrun simctl io booted screenshot`, iPhone 17 Pro Max, iOS 27.0) of the shipped onboarding screen, 1320×2868. Only this one screen is captured; chat, voice and memory screens have no verified capture yet.
 
 ## Architecture
 ```mermaid
@@ -35,7 +37,7 @@ bash scripts/demo.sh  # → DEMO_OK
 6. Models add/load (checksum)
 7. Settings cloud toggle, export/delete
 
-Evidence: `docs/evidence/demo.log`, `bench.json`. UI screenshots are not included yet (see the note at the top).
+Evidence: `docs/evidence/demo.log`, `bench.json`, onboarding screenshot in `docs/screenshots/` (see the note at the top).
 
 ## Configuration
 - `hasOnboarded` in UserDefaults, `cloudEnabled` in AppStorage, `ModelRecord.checksum` verified on load.

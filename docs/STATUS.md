@@ -4,7 +4,7 @@
 
 ## Current phase: Phase 6 CLOSED (2026-11-30) — release v0.6.0
 
-Release: `v0.6.0` (`docs/RELEASE_v0.6.0.md`), 4 XCTests green (build-for-testing), 2 real simulator screenshots (539K onboarding + 67K tab), demo `DEMO_OK` (`docs/evidence/demo.log`), bench `first token 80ms` (`docs/evidence/bench.json`), backup `BACKUP_OK` (`docs/evidence/backup.json`).
+Release: `v0.6.0` (`docs/RELEASE_v0.6.0.md`), 4 XCTests green (build-for-testing), 1 verified simulator screenshot (`docs/screenshots/onboarding-iphone17promax.png`, 1320×2868), demo `DEMO_OK` (`docs/evidence/demo.log`), bench `first token 80ms` (`docs/evidence/bench.json`), backup `BACKUP_OK` (`docs/evidence/backup.json`).
 
 Verified: `xcodebuild build-for-testing` → TEST BUILD SUCCEEDED; `xcrun simctl` launch + screenshots; `bash scripts/demo.sh` → DEMO_OK.
 
@@ -67,5 +67,5 @@ Phase 1: scaffold Xcode project, SwiftData schema, DesignSystem tokens, CI via x
 ## Full-pass (2026-12-01) — backend/UI, stub-safe
 - CloudRuntime stub test `CloudRuntimeTests` added (missing credentials -> unavailable without network; HTTPS validation unit). `xcodebuild build-for-testing` TEST BUILD SUCCEEDED (iPhone 17 Pro Max). `xcodebuild test` for the macOS scheme (`AuraMac`) executed here: AuraTests + CloudRuntimeTests all passed. The iOS Simulator test run hangs in this environment (simulator issue) — iOS tests are compile-verified, not executed here.
 - Motion: ChatView uses `Motion.streamingDots(animated: !reduceMotion)` for Thinking state; `Motion.swift` extended with `animated` flag honoring Reduce Motion. Regenerated project via xcodegen (Motion.swift in target).
-- Screenshots: the captures listed as refreshed were blank on inspection and have been removed; no UI screenshots are included in this package.
+- Screenshots: earlier blank captures were removed; one verified frame is now shipped — `docs/screenshots/onboarding-iphone17promax.png` (iPhone 17 Pro Max, iOS 27.0, captured with `xcrun simctl io booted screenshot`). Chat/voice/memory screens remain uncaptured.
 - Bench/demo prior evidence retained (`bench.json` first_token 80ms, `demo.log` DEMO_OK). Live cloud path recorded blocked-pending-key (needs Keychain provider entry + valid key).

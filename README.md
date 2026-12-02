@@ -2,8 +2,7 @@
 
 Local-first SwiftUI app with SwiftData, Keychain, deterministic stub runtime (no model download required). Privacy: default local, cloud opt-in per message.
 
-![Onboarding](docs/screenshots/aura-onboarding.png)
-![Chat](docs/screenshots/aura-chat.png)
+> Screenshot note: this package ships no verified UI capture. Earlier simulator captures turned out to be blank and were removed; a device/simulator capture pass is still pending.
 
 ## Architecture
 ```mermaid
@@ -36,7 +35,7 @@ bash scripts/demo.sh  # → DEMO_OK
 6. Models add/load (checksum)
 7. Settings cloud toggle, export/delete
 
-Evidence: `docs/evidence/demo.log`, `bench.json`; screenshots `docs/screenshots/aura-*.png`.
+Evidence: `docs/evidence/demo.log`, `bench.json`. UI screenshots are not included yet (see the note at the top).
 
 ## Configuration
 - `hasOnboarded` in UserDefaults, `cloudEnabled` in AppStorage, `ModelRecord.checksum` verified on load.

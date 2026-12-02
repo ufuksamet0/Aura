@@ -8,7 +8,7 @@ Privacy-first native iOS assistant: onboarding, streaming chat, voice fallback, 
 - `xcodebuild test` → 4 tests green (model checksum, streaming cancel, memory search, doc import) — simulator build-for-testing green, device launch verified via simctl (539K onboarding + 67K tab screenshots).
 - Demo: onboarding → chat → voice fallback → memory → docs → models → settings, `DEMO_OK` (`docs/evidence/demo.log`).
 - Bench: first token ~80ms, 12.5 tok/s (stub), 7.67ms Yjs not applicable (native).
-- Screenshots: `docs/screenshots/aura-*.png` (2 real simulator captures, 539K + 67K).
+- Screenshots: none included. Earlier simulator captures were blank and have been removed; recapture is pending.
 
 ## Deploy
 

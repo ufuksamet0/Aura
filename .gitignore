@@ -2,3 +2,6 @@ Aura.xcworkspace/xcshareddata/
 DerivedData/
 *.xcuserstate
 .DS_Store
+
+# xcodebuild derived data
+.build/

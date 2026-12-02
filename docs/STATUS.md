@@ -65,7 +65,7 @@ Phase 1: scaffold Xcode project, SwiftData schema, DesignSystem tokens, CI via x
 - MotionUI: 120-200ms ease-out utilities + prefers-reduced-motion support (web _product/product.css or native Motion.swift for 09-Aura).
 
 ## Full-pass (2026-12-01) — backend/UI, stub-safe
-- CloudRuntime stub test `CloudRuntimeTests` added (missing credentials -> unavailable without network; HTTPS validation unit). `xcodebuild build-for-testing` TEST BUILD SUCCEEDED (iPhone 17 Pro Max). `xcodebuild test` runner hangs in this env (known sim issue, same as prior phases) — tests compile-verified, not executed here.
+- CloudRuntime stub test `CloudRuntimeTests` added (missing credentials -> unavailable without network; HTTPS validation unit). `xcodebuild build-for-testing` TEST BUILD SUCCEEDED (iPhone 17 Pro Max). `xcodebuild test` for the macOS scheme (`AuraMac`) executed here: AuraTests + CloudRuntimeTests all passed. The iOS Simulator test run hangs in this environment (simulator issue) — iOS tests are compile-verified, not executed here.
 - Motion: ChatView uses `Motion.streamingDots(animated: !reduceMotion)` for Thinking state; `Motion.swift` extended with `animated` flag honoring Reduce Motion. Regenerated project via xcodegen (Motion.swift in target).
-- Screenshots refreshed on booted iPhone 17e (`aura-chat/overview-2026-12-01.png`, 58-69K) via simctl install/launch.
+- Screenshots: the captures listed as refreshed were blank on inspection and have been removed; no UI screenshots are included in this package.
 - Bench/demo prior evidence retained (`bench.json` first_token 80ms, `demo.log` DEMO_OK). Live cloud path recorded blocked-pending-key (needs Keychain provider entry + valid key).

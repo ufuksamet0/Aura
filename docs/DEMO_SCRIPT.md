@@ -12,4 +12,4 @@ Unattended: `xcodebuild build-for-testing` → launch on iPhone 17 simulator →
 | 75–85s | Models: add demo → load (checksum ok) → Loaded badge | bad checksum throws |
 | 85–90s | Settings: cloud toggle, export, delete | export JSON, erase wipes |
 
-Screens: `docs/screenshots/aura-*.png` (simulator, 1280x900).
+Screens: not included in this package yet (earlier captures were blank and removed).
